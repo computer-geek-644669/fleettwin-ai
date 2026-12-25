@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F6F4EF;
+    color: #16211F;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Warm subtle dot texture for main SaaS workspace */
+.bg-workspace-grid {
+  background-color: #F6F4EF;
+  background-image: radial-gradient(rgba(16, 35, 32, 0.055) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Clean warm scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EDE9DF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7C0B1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9B9384;
+}
+
+/* Range sliders styled cleanly for Signal Orange brand */
+input[type='range'] {
+  cursor: pointer;
+}
+
+/* MapLibre 3D live tracking marker & popup styling */
+.custom-pulse-marker,
+.truck-marker-icon,
+.city-hub-marker {
+  background: transparent;
+  border: none;
+}
+
+.truck-heading-arrow {
+  transition: transform 0.65s ease-out;
+  transform-origin: center center;
+}
+
+.maplibregl-popup-content {
+  background: #FFFFFF !important;
+  color: #16211F !important;
+  border: 1px solid #E4DED2 !important;
+  border-radius: 14px !important;
+  padding: 12px 14px !important;
+  box-shadow: 0 14px 32px rgba(16, 35, 32, 0.16) !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: #FFFFFF !important;
+}
+
+.maplibregl-popup-close-button {
+  color: #778580 !important;
+  font-size: 16px !important;
+  padding: 2px 7px !important;
+}
+
+.maplibregl-popup-close-button:hover {
+  color: #16211F !important;
+  background: transparent !important;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 9px !important;
+  background: rgba(255, 255, 255, 0.82) !important;
+  color: #4B5B57 !important;
+  border-radius: 6px !important;
+  border: 1px solid rgba(228, 222, 210, 0.9) !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #1D4ED8 !important;
+}

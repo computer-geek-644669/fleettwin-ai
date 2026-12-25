@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: fleettwin-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./fleettwin.db
